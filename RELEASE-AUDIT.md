@@ -13,6 +13,8 @@ AE2/NEI 终端接入方案未重写。
 - 物品终端收起时增加域轮换按钮；
 - 切换域时调用 AE2 原生类型过滤接口并通知服务端，使资源列表与分类树一致；
 - 切换域退出添加/NEI/图标模式，避免跨域使用旧添加目标；
+- 修正 @Mod 显示名与版本号，避免游戏模组列表和方案 createdWith 仍显示旧名称/旧版本；
+- 新增 ModMetadataSmokeTest，校验 @Mod、VERSION 与 mcmod.info 一致；
 - 需要实机确认三域切换、原生类型过滤按钮状态和服务端起物品列表同步。
 
 ## 0.2 1.1.2 作者个人预设
@@ -192,7 +194,7 @@ gradle cat05PerformanceTest --offline --no-daemon
 
 - 版本：`1.1.3`
 - JAR：`GTNH-AE2-Advanced-Categories-1.1.3.jar`
-- JAR 大小：648082 bytes
-- SHA-256：`545CF38D075586048FB628AB729C000E349F3D2340C5D94341098A9C4E6EBB2C`
+- JAR 大小：648074 bytes
+- SHA-256：`F52EEC6E734EAA5463014271E995D619FFA06B72FE960C2FE8FCBA396F181866`
 - GitHub 干净源码目录：`github-source/`
 - 完整源码压缩包：见 `release/` 下对应源码包

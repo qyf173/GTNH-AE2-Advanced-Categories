@@ -116,6 +116,13 @@ def presetTest = tasks.register('presetTest', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
     mainClass = 'dev.gtnh.aecategories.client.SchemeFilesSmokeTest'
 }
+def metadataTest = tasks.register('metadataTest', JavaExec) {
+    group = 'verification'
+    description = 'Checks @Mod, VERSION and mcmod.info metadata agreement.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.ModMetadataSmokeTest'
+}
 def cat05Perf = tasks.register('cat05PerformanceTest', JavaExec) {
     group = 'verification'
     description = 'Runs the CAT-05 scale probe (60k resources, 500 categories, 100k relations).'
@@ -130,5 +137,6 @@ tasks.named('test') {
     dependsOn 'cat06IconTest'
     dependsOn 'cat07SchemeTest'
     dependsOn 'presetTest'
+    dependsOn 'metadataTest'
     dependsOn 'localizationTest'
 }
