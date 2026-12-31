@@ -82,12 +82,14 @@ public final class GuiCategoryManagerScreen extends GuiScreen {
         String addCategoryId = this.panel.takePendingAddCategoryId();
         if (addCategoryId != null) {
             this.parent.beginAddItemMode(addCategoryId);
+            this.panel.closeForResize();
             returnToParent();
             return;
         }
         String neiCategoryId = this.panel.takePendingNeiCategoryId();
         if (neiCategoryId != null) {
             this.parent.beginNeiHoverMode(neiCategoryId);
+            this.panel.closeForResize();
             returnToParent();
             return;
         }

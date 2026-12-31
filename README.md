@@ -27,7 +27,7 @@
 
 ## 安装
 
-1. 将 `AE2-Advanced-Categories-1.1.0.jar` 放入 GTNH 实例的 `mods` 目录。
+1. 将 `AE2-Advanced-Categories-1.1.1.jar` 放入 GTNH 实例的 `mods` 目录。
 2. 启动游戏。
 3. 打开 AE2 ME 终端，左侧会出现分类栏。
 

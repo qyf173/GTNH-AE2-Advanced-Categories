@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.gtnh.aecategories'
-version = '1.1.0'
+version = '1.1.1'
 base { archivesName = 'AE2-Advanced-Categories' }
 
 java {

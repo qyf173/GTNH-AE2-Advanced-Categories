@@ -640,39 +640,6 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         }
     }
 
-    private void drawAddModeOverlay() {
-        String[] lines;
-        if (!this.expanded || this.navigationRect == null) {
-            return;
-        }
-        if (this.neiHoverCategoryId != null) {
-            lines = new String[]{Text.tr("NEI\u6dfb\u52a0"), this.neiHoverCategoryName, Text.tr("N \u52a0\u5165"), Text.tr("A \u5c5e\u6027"), Text.tr("Esc\u9000\u51fa"), this.addModeFeedback != null && System.currentTimeMillis() < this.addModeFeedbackUntil ? this.addModeFeedback : ""};
-        } else if (this.addModeCategoryId != null) {
-            lines = new String[]{Text.tr("\u7269\u54c1\u6dfb\u52a0"), this.addModeCategoryName, Text.tr("\u70b9\u51fb\u7269\u54c1"), Text.tr("Esc\u9000\u51fa"), this.addModeFeedback != null && System.currentTimeMillis() < this.addModeFeedbackUntil ? this.addModeFeedback : ""};
-        } else {
-            if (this.addModeFeedback != null && System.currentTimeMillis() < this.addModeFeedbackUntil) {
-                return;
-            }
-            return;
-        }
-        if (domain != CategoryDomain.ITEM) {
-            String resource = domain == CategoryDomain.FLUID ? Text.tr("流体") : Text.tr("源质");
-            lines[0] = resource + Text.tr("添加");
-            lines[2] = Text.tr("点击") + resource;
-        }
-        int x = this.navigationRect.x + 3;
-        int y = this.navigationRect.y + 26;
-        int w = this.navigationRect.width - 6;
-        int h = Math.min(this.navigationRect.height - 30, lines.length * 14 + 8);
-        if (w <= 0 || h <= 0) {
-            return;
-        }
-        Ae2NativeTheme.panel(x, y, w, h);
-        for (int i = 0; i < lines.length && 12 + i * 14 <= h; ++i) {
-            Ae2NativeTheme.centerText(this.fontRendererObj, lines[i], x + 2, y + 3 + i * 14, w - 4, 14, Ae2NativeTheme.TEXT);
-        }
-    }
-
     private boolean isOverMonitorableSlot(int mouseX, int mouseY) {
         if (this.monitorableSlots == null) {
             return false;
@@ -894,7 +861,6 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         this.applyNativeCategoryFilter();
         super.drawScreen(mouseX, mouseY, partialTicks);
         this.applyNativeCategoryFilter();
-        this.drawAddModeOverlay();
         if (this.iconMode && this.isOverIconSlot(mouseX, mouseY)) {
             ArrayList<String> lines = new ArrayList<String>();
             lines.add(Text.tr("\u5206\u7c7b\u56fe\u6807"));
@@ -937,7 +903,6 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         // The manager uses the same panel while it is open. Do not let the
         // parent terminal's current domain overwrite the manager's tab.
         if (this.categoryPanel.isOpen()) return;
-        if (nativeCategoryRepo == null) return;
         int mask = nativeMask();
         CategoryDomain next = domainSwitch.update(mask);
         CategoryGroup space = CategoryClientStorage.get().getCurrentGroup();
@@ -954,6 +919,9 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
             categoryFilterCache.invalidate();
             navTreeScroll = 0;
         }
+        // Keep the tree bound to the terminal domain even when the native
+        // ItemRepo filter cannot be installed on a particular AE2 build.
+        if (nativeCategoryRepo == null) return;
         boolean picking = addModeCategoryId != null;
         List<String> ids = picking ? java.util.Collections.singletonList(CategoryStore.SYSTEM_ALL)
                 : new ArrayList<String>(categoryPanel.getSelectedIds());
@@ -1132,6 +1100,7 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     protected void mouseClicked(int mouseX, int mouseY, int button) {
+        if (this.handleNavigationClick(mouseX, mouseY)) return;
         if (this.neiHoverCategoryId != null) {
             return;
         }
@@ -1173,53 +1142,56 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
                 return;
             }
         }
-        if (this.expanded && this.isInNavigation(mouseX, mouseY)) {
-            CategoryPanel.Row row;
-            int localX = mouseX - this.guiLeft;
-            int localY = mouseY - this.guiTop;
-            if (this.navWidth >= 140 && this.isOverIconModeButton(localX, localY)) {
-                if (this.iconMode) this.clearIconMode();
-                else this.enterIconMode();
-                return;
-            }
-            if (this.isOverNavTopButton(localX, localY)) {
-                this.cycleNavPreference();
-                return;
-            }
-            if (this.navWidth >= 140 && localX >= 24 && localX < this.navWidth - 20
-                    && localY >= 5 && localY < 19) {
-                this.clearIconMode();
-                this.openGroupSelector(this);
-                return;
-            }
-            if (this.navWidth < 140 && (row = this.navTreeRowAt(localX, localY)) != null) {
-                if (row.favoriteHeader) {
-                    this.categoryPanel.toggleFavoritesCollapsed();
-                } else if (row.category != null) {
-                    this.categoryPanel.selectCategory(row.category.getId());
-                }
-                return;
-            }
-            if (this.isOverDrawerButton(localX, localY) || this.isOverManageButton(localX, localY)) {
-                this.clearIconMode();
-                this.openCategoryManager();
-                return;
-            }
-            if (this.navWidth >= 140 && (row = this.navTreeRowAt(localX, localY)) != null) {
-                if (row.favoriteHeader) {
-                    this.categoryPanel.toggleFavoritesCollapsed();
-                } else if (row.category == null) {
-                    // Ignore synthetic rows.
-                } else if (localX <= 26 && row.hasChildren) {
-                    this.categoryPanel.toggleExpanded(row.category.getId());
-                } else {
-                    if (this.iconMode) this.clearIconMode();
-                    this.categoryPanel.selectCategory(row.category.getId());
-                }
-            }
-            return;
-        }
         super.mouseClicked(mouseX, mouseY, button);
+    }
+
+    /** Navigation clicks must work in add/NEI modes just like the overlay terminals. */
+    private boolean handleNavigationClick(int mouseX, int mouseY) {
+        if (!(this.expanded && this.isInNavigation(mouseX, mouseY))) return false;
+        CategoryPanel.Row row;
+        int localX = mouseX - this.guiLeft;
+        int localY = mouseY - this.guiTop;
+        if (this.navWidth >= 140 && this.isOverIconModeButton(localX, localY)) {
+            if (this.iconMode) this.clearIconMode();
+            else this.enterIconMode();
+            return true;
+        }
+        if (this.isOverNavTopButton(localX, localY)) {
+            this.cycleNavPreference();
+            return true;
+        }
+        if (this.navWidth >= 140 && localX >= 24 && localX < this.navWidth - 20
+                && localY >= 5 && localY < 19) {
+            this.clearIconMode();
+            this.openGroupSelector(this);
+            return true;
+        }
+        if (this.navWidth < 140 && (row = this.navTreeRowAt(localX, localY)) != null) {
+            if (row.favoriteHeader) {
+                this.categoryPanel.toggleFavoritesCollapsed();
+            } else if (row.category != null) {
+                this.categoryPanel.selectCategory(row.category.getId());
+            }
+            return true;
+        }
+        if (this.isOverDrawerButton(localX, localY) || this.isOverManageButton(localX, localY)) {
+            this.clearIconMode();
+            this.openCategoryManager();
+            return true;
+        }
+        if (this.navWidth >= 140 && (row = this.navTreeRowAt(localX, localY)) != null) {
+            if (row.favoriteHeader) {
+                this.categoryPanel.toggleFavoritesCollapsed();
+            } else if (row.category == null) {
+                // Ignore synthetic rows.
+            } else if (localX <= 26 && row.hasChildren) {
+                this.categoryPanel.toggleExpanded(row.category.getId());
+            } else {
+                if (this.iconMode) this.clearIconMode();
+                this.categoryPanel.selectCategory(row.category.getId());
+            }
+        }
+        return true;
     }
 
     protected void keyTyped(char typedChar, int keyCode) {
@@ -1426,9 +1398,6 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         if (this.navWidth <= 0) {
             return;
         }
-        if (this.neiHoverCategoryId != null || this.addModeCategoryId != null) {
-            return;
-        }
         if (this.navWidth < 140) {
             this.drawNavTopButton(true);
             this.drawCollapsedTree();
@@ -1447,6 +1416,11 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         this.drawNavTopButton(false);
         String hint = "";
         int hintColor = Ae2NativeTheme.TEXT;
+        if (this.neiHoverCategoryId != null) {
+            hint = Text.tr("NEI添加: ") + this.neiHoverCategoryName + Text.tr(" (N 加入)");
+        } else if (this.addModeCategoryId != null) {
+            hint = Text.tr("物品添加: ") + this.addModeCategoryName;
+        }
         if (this.layoutNotice != null && System.currentTimeMillis() < this.layoutNoticeUntil) {
             hint = this.layoutNotice;
             hintColor = Ae2NativeTheme.TEXT;
