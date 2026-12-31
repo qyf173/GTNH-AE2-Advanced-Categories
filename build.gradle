@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.gtnh.aecategories'
-version = '1.1.1'
+version = '1.1.2'
 base { archivesName = 'AE2-Advanced-Categories' }
 
 java {
@@ -109,6 +109,13 @@ def localizationTest = tasks.register('localizationTest', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
     mainClass = 'dev.gtnh.aecategories.core.text.LocalizationSmokeTest'
 }
+def presetTest = tasks.register('presetTest', JavaExec) {
+    group = 'verification'
+    description = 'Loads and validates the built-in author preset.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.client.SchemeFilesSmokeTest'
+}
 def cat05Perf = tasks.register('cat05PerformanceTest', JavaExec) {
     group = 'verification'
     description = 'Runs the CAT-05 scale probe (60k resources, 500 categories, 100k relations).'
@@ -122,5 +129,6 @@ tasks.named('test') {
     dependsOn cat05Test
     dependsOn 'cat06IconTest'
     dependsOn 'cat07SchemeTest'
+    dependsOn 'presetTest'
     dependsOn 'localizationTest'
 }

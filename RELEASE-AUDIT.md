@@ -1,11 +1,18 @@
-# AE2 Advanced Categories 1.1.1 发布审计
+# AE2 Advanced Categories 1.1.2 发布审计
 
 审计日期：2026-12-31  
 基线：1.0.1（源码与 JAR 已备份到 `backups/pre-audit-1.0.1/`）  
-目标版本：1.1.1
+目标版本：1.1.2
 
 本轮只处理发布稳定性和发布资料，不新增终端、分类或控制方块功能；已稳定的
 AE2/NEI 终端接入方案未重写。
+
+## 0.2 1.1.2 作者个人预设
+
+- 内置作者个人预设「GTNH · 电压优先 12 精简版」，文件名为 `gtnh-voltage-12.aecat`；
+- 预设计数：190 个物品分类、56 个流体分类、0 个源质分类、2 条物品规则；
+- 新增 `presetTest`，通过真实的内置资源加载路径解析并校验数量；
+- 内置文件保留作者原始内容，`author` 字段仍为空。
 
 ## 0.1 1.1.1 物品终端同步修复
 
@@ -135,12 +142,12 @@ gradle cat05PerformanceTest --offline --no-daemon
 
 ## 4. 静态检查记录
 
-- 1.1.1 JAR 内已确认不含 `.aecat` 预设文件；
+- 1.1.2 JAR 内已确认包含内置十二版 `.aecat` 预设文件；
 - JAR 内包含 `LICENSE`、`COPYING`、`COPYING.LESSER`、`THIRD-PARTY-NOTICES.md`；
 - GitHub 干净源码目录除标准 Gradle Wrapper JAR 外不包含第三方开发 JAR，也不包含 `build/`、测试截图、日志、存档或内部交接文档；
 - Git 跟踪文件中的旧内部交接文档已移除；
 - 分类数量、方案大小、存档内部结构均有对应代码和测试；
-- 版本号在 `build.gradle`、`mcmod.info` 和发布文档中统一为 `1.1.1`；
+- 版本号在 `build.gradle`、`mcmod.info` 和发布文档中统一为 `1.1.2`；
 - Gradle Wrapper 已生成并纳入干净源码目录。
 
 ## 5. 许可证审计
@@ -171,13 +178,13 @@ gradle cat05PerformanceTest --offline --no-daemon
    - 物品终端从成员页进入“终端添加”后左侧分类栏仍可见，物品域不显示流体/源质分类。
 3. 多人服务器、所有可选模组组合、未安装 Thaumcraft 的可选环境未完整覆盖。
 4. GitHub 源码需要本地准备 `libs/` 中的第三方 JAR 才能构建；依赖获取说明已写入 `BUILD.md`。
-5. 当前版本明确不内置分类预设；后续预设由作者提供后另行加入和审计。
+5. 当前版本内置作者个人预设「GTNH · 电压优先 12 精简版」；该预设已通过内置加载测试，仍需实机确认导入后的界面和分类显示。
 
 ## 7. 发布产物
 
-- 版本：`1.1.1`
-- JAR：`AE2-Advanced-Categories-1.1.1.jar`
-- JAR 大小：465598 bytes
-- SHA-256：`87496FC468083365F5CD90340DB8C4E116DC91D4B70478951152A758B002ED8A`
+- 版本：`1.1.2`
+- JAR：`AE2-Advanced-Categories-1.1.2.jar`
+- JAR 大小：647111 bytes
+- SHA-256：`3A3E2DDB4E8C6986B32859C1CC0B0A3B83CE1DC1771545EE14199A10525EA13C`
 - GitHub 干净源码目录：`github-source/`
 - 完整源码压缩包：见 `release/` 下对应源码包

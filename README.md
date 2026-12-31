@@ -27,7 +27,7 @@
 
 ## 安装
 
-1. 将 `AE2-Advanced-Categories-1.1.1.jar` 放入 GTNH 实例的 `mods` 目录。
+1. 将 `AE2-Advanced-Categories-1.1.2.jar` 放入 GTNH 实例的 `mods` 目录。
 2. 启动游戏。
 3. 打开 AE2 ME 终端，左侧会出现分类栏。
 
@@ -77,9 +77,11 @@ config/aecategories/schemes/
 
 将其他玩家的 `.aecat` 文件放入该目录，在“导入方案”页面点击“刷新”即可看到。格式说明见 `AECAT-FORMAT-v1.md`。
 
-## 分类方案
+## 内置预设
 
-当前版本不内置预设。将新的 `.aecat` 文件放入 `config/aecategories/schemes/` 后，在“导入方案”页面刷新并导入。
+当前版本内置作者个人预设「GTNH · 电压优先 12 精简版」。
+
+在“导入方案”页面可以直接选择该内置预设，也可以继续刷新 `config/aecategories/schemes/` 中的外部方案。
 
 ## 数据保存位置
 

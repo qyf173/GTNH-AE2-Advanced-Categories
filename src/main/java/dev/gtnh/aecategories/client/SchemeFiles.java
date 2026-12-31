@@ -20,7 +20,7 @@ import java.util.List;
 public final class SchemeFiles {
 
     public static final String EXT = ".aecat";
-    public static final String BUILTIN = "/assets/aecategories/schemes/gtnh-general.aecat";
+    public static final String BUILTIN = "/assets/aecategories/schemes/gtnh-voltage-12.aecat";
 
     private SchemeFiles() {}
 

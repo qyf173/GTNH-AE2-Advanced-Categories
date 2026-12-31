@@ -3,7 +3,7 @@
     "modid": "aecategories",
     "name": "AE2 Advanced Categories",
     "description": "A client-side extension for Applied Energistics 2 that adds customizable category trees, rule-based filtering, category icons, independent workspaces and shareable category presets to ME terminals.",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "mcversion": "1.7.10",
     "authorList": ["GTNH AE2 Categories"],
     "dependencies": ["appliedenergistics2"]
