@@ -1,0 +1,126 @@
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '2.0.6'
+}
+
+group = 'dev.gtnh.aecategories'
+version = '1.1.0'
+base { archivesName = 'AE2-Advanced-Categories' }
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(8) }
+}
+
+minecraft {
+    mcVersion.set('1.7.10')
+}
+
+repositories {
+    maven { url = uri('https://nexus.gtnewhorizons.com/repository/public/') }
+    mavenCentral()
+    maven { url = uri('https://maven.minecraftforge.net/') }
+}
+
+dependencies {
+    compileOnly files('libs/appliedenergistics2-rv3-beta-1104-GTNH.jar', 'libs/gtnhlib-0.11.58.jar')
+    compileOnly files('libs/NotEnoughItems-2.8.175-GTNH.jar')
+    compileOnly files('libs/fastutil-8.5.12.jar')
+    compileOnly files('libs/gson-2.2.4.jar')
+    testRuntimeOnly files('libs/gson-2.2.4.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    from('LICENSE', 'COPYING', 'COPYING.LESSER', 'THIRD-PARTY-NOTICES.md')
+}
+
+
+tasks.named('test') {
+    failOnNoDiscoveredTests = false
+}
+
+// The historical project uses main()-style smoke tests. Keep the generic
+// domain suite Gradle-driven instead of leaving it as an unused class.
+tasks.register('genericCategoryTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs CAT-04A generic Item/Fluid/Essentia data-layer tests.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.GenericCategoryEngineSmokeTest'
+}
+
+tasks.register('legacyCategoryTests', JavaExec) {
+    group = 'verification'
+    description = 'Runs existing Item/category main()-style regression suite.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.Cat04aLegacySmokeSuite'
+}
+
+tasks.register('groupCategoryTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs CAT-04B group, terminal memory and v4 persistence tests.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.group.CategoryGroupSmokeTest'
+}
+
+def suites = [deepMembershipTest: 'core.category.CategoryDeepMembershipTest',
+              storageTest: 'client.storage.CategoryStorageSmokeTest',
+              layoutTest: 'client.layout.TerminalLayoutSmokeTest',
+              attributesTest: 'core.attribute.AttributeQuerySmokeTest',
+              domainTest: 'core.group.DomainSwitchTest']
+suites.each { taskName, entry ->
+    tasks.register(taskName, JavaExec) {
+        group = 'verification'
+        dependsOn tasks.named('testClasses')
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = 'dev.gtnh.aecategories.' + entry
+    }
+}
+def cat05Test = tasks.register('cat05CoreTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs CAT-05 multi-select, batch transaction, history and lookup tests.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.Cat05CoreTest'
+}
+def cat06IconTest = tasks.register('cat06IconTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs CAT-06 category icon serialization, v4 compatibility, snapshots and isolation tests.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.Cat06IconTest'
+}
+def cat07SchemeTest = tasks.register('cat07SchemeTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs CAT-07 portable scheme roundtrip, isolation and safety tests.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.Cat07SchemeTest'
+}
+def localizationTest = tasks.register('localizationTest', JavaExec) {
+    group = 'verification'
+    description = 'Checks English and Chinese language key parity.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.text.LocalizationSmokeTest'
+}
+def cat05Perf = tasks.register('cat05PerformanceTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs the CAT-05 scale probe (60k resources, 500 categories, 100k relations).'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.gtnh.aecategories.core.category.Cat05PerformanceTest'
+}
+tasks.named('test') {
+    dependsOn 'genericCategoryTest', 'legacyCategoryTests', 'groupCategoryTest'
+    dependsOn suites.keySet()
+    dependsOn cat05Test
+    dependsOn 'cat06IconTest'
+    dependsOn 'cat07SchemeTest'
+    dependsOn 'localizationTest'
+}

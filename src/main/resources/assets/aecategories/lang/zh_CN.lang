@@ -1,0 +1,967 @@
+# 中文语言表。键名为 aecat.<源字符串 SHA-1>，参见 core/text/Text.java。
+#  · 失败 
+aecat.d2847ad32bb303c7fb5d7aba966f45ea62779741= · 失败 
+# 分类 · 
+aecat.4d680106e78a58a13d70910839efc84c19f6f33d=分类 · 
+# 图标
+aecat.1f24c1e5aafa3302a1cdefa1f49cca109e56c209=图标
+# 图标: 
+aecat.36670fae3e3aa19daea2fb85f8856627ffd2f3bc=图标: 
+# 全
+aecat.32a6d731e2c53092bae6e60ed70b2b7a1abdd606=全
+# 流体
+aecat.b029b7b952ee62826c69f265bc7785dacc17cd4a=流体
+# 源质
+aecat.1799b52589c983efd070bc0fc2d3f0af80392327=源质
+# 物品
+aecat.5c2475c0b47e384f04fba18691d82827e22a4d85=物品
+# 流
+aecat.e970946cca3582f84afc0e624b8cb2215e8c4bf7=流
+# 源
+aecat.9394cdbfe13395b76db58de71f11274ff18a1b25=源
+# 物
+aecat.bea55d0635be6c57771cb26df0d0dec652f9888f=物
+# 管理
+aecat.4989b5cf94838935b231d38c0c49db7088c20a67=管理
+# 设置图标
+aecat.aaedf90819d65871d2ff6ae8fa7f4b4dca91d13d=设置图标
+# 滚轮
+aecat.06de746a8d4857a55567198991ef0aacecffec06=滚轮
+# 已撤销
+aecat.61063ba81b3c395b118e89d25b02959dfe3b591c=已撤销
+# 无可撤销操作或保存失败
+aecat.28dec76b934083a579ff708000bbd30a49ea00bd=无可撤销操作或保存失败
+# 已重做
+aecat.dcddfe11d3d5fee9bcabe566f2f8275fa2a68198=已重做
+# 无可重做操作或保存失败
+aecat.b3ad5757c06f5d5702ac6986b338b325816fed67=无可重做操作或保存失败
+# 已按属性选择 
+aecat.7caeba0db905f3b2528c2f9c6079bf18abbb54fe=已按属性选择 
+#  个成员，可继续批量操作
+aecat.ea125db3b41c6fe74f05b852a436d15154554ee9= 个成员，可继续批量操作
+# 已按流体属性选择 
+aecat.cb531147c38d64a4cd3c8f623757e050e340922f=已按流体属性选择 
+# 请单选一个普通分类
+aecat.4152f4a2a0cc2c2f5519df1211341355506f6a0b=请单选一个普通分类
+# 已收藏
+aecat.2d2cdabf29b84eda485bc3e866a1347ab1ef169c=已收藏
+# 已取消收藏
+aecat.0fc87e830997b5b74f32cc5abbca5e47e2eb0750=已取消收藏
+# 图标未变化
+aecat.47188e27407b91cedfb541393f2639803ff778a5=图标未变化
+# 已清除图标
+aecat.a2adc4750cd8c67efa0d8c5ba3cb6bf26be97075=已清除图标
+# 已设置图标
+aecat.a82ee4122fce6d58475789db8e265414ef185ca5=已设置图标
+# 该物品无法作为图标
+aecat.6b044c7b68b1d49b50b0dacd6c98655e0ac50da4=该物品无法作为图标
+# 请选择一个普通分类
+aecat.b3307725e6bd447efe957e4873099747bd015fdc=请选择一个普通分类
+# 分类已排序
+aecat.b048dc27a217758a710ea1ad6733f7eda7b7b560=分类已排序
+# 已按名称排序
+aecat.c9b83ba5a135569d250930630a2be325e066a1cf=已按名称排序
+# 收藏顺序已调整
+aecat.940fadd6a902b587516391addf31987886675daa=收藏顺序已调整
+# 已选 
+aecat.17f3287f616bc5dc1a0e167ea85f496ab92bc0a4=已选 
+#  个分类
+aecat.497e1f0a06c34f90b255f22627bbd8bb0268f485= 个分类
+# 全部物品
+aecat.17f7568086a6b5aa0fc85d0b54dba868699fc4c8=全部物品
+# 分类管理
+aecat.3c0e2d8851d5d659e64c0d09516aff88ce1701c2=分类管理
+# 当前: 
+aecat.92719d83c0edcaa3bc34d8d21174fd8171930d12=当前: 
+# 搜索分类
+aecat.c3113f23165eb88c70cdc87f5cd175aa4fd3c834=搜索分类
+# 组: 
+aecat.c868f96db2a719a9839238fcba56ae89f9f566c9=组: 
+# 没有匹配的分类
+aecat.35287bb5d00adeb2479b92a106972ef7fc4ba7c3=没有匹配的分类
+# 滚轮翻页
+aecat.1d0b332575828959999ddb4ddd864fd517b1e529=滚轮翻页
+# 排序与收藏
+aecat.1be69e05d336ab2832016eee8b9922453574bbd4=排序与收藏
+# 确认按名称排序当前同级分类？
+aecat.6d8736e7b832f54eb6cdde193d8271e509c41f39=确认按名称排序当前同级分类？
+# 确认
+aecat.b56d9ac6c5a079e6f6d1a93ca9d6aa85f691e816=确认
+# 取消
+aecat.4d0b4688c787cf6c33c744bdad5f7d7f56b0feee=取消
+# 上移
+aecat.8a0c839791d3641013a7ce497f909a24d8219156=上移
+# 下移
+aecat.05c46fa3b77cf23095529632c5d77b8a991e8530=下移
+# 置顶
+aecat.7bcf18641fd7d0bff0c8599c9dc9ce40cc5cf731=置顶
+# 置底
+aecat.2298689240dd67380a4a5a37c9e7b8d73ecd94d8=置底
+# 按名称
+aecat.0ea96767dabd187a12223f213abd0ea4a194225d=按名称
+# 收藏上移
+aecat.8af2605bd8628f5d25ff26bf61a18917debc28d4=收藏上移
+# 收藏下移
+aecat.183fed4024168edfbe6ef76c667f61784ff06df6=收藏下移
+# 多选时请先收敛为单个分类
+aecat.65270d30e92c5b5f9c332db71e33140b785cc90e=多选时请先收敛为单个分类
+# 系统分类不能作为父分类
+aecat.551ab03ea3a8c70a5307578fc7ca476db4c82341=系统分类不能作为父分类
+# 系统分类不能重命名
+aecat.25ed6eaad20c30d7b9bbc3690809654794647b33=系统分类不能重命名
+# 系统分类不能删除
+aecat.13b22273f0ea36b0aa223c81cc46854bac5039f7=系统分类不能删除
+# 系统分类不能移动
+aecat.17ca1184c7ac835114bd1b0f354b2070251f1323=系统分类不能移动
+# 点击目标分类，或选择“根级”
+aecat.6d12281f611945e7ad65b77e1c1f23329d91ebb2=点击目标分类，或选择“根级”
+# 请先选择一个普通分类
+aecat.094a8c07f23b4c78434d449f5bf6115cbf106957=请先选择一个普通分类
+# 移除
+aecat.2f752c005ec521940cd977683a49c605583b1cad=移除
+# 当前分类没有可显示的物品
+aecat.497970eeee80f329e69c913c67afebcb169ae47b=当前分类没有可显示的物品
+# 没有匹配的成员
+aecat.9c2fc26692dbc3d11675ebc54aa1f3c3adf72529=没有匹配的成员
+# 当前分类没有可显示的流体
+aecat.8e0b2dbd8f23b41603d9b56b6a729320b674124d=当前分类没有可显示的流体
+# 当前分类没有可显示的源质
+aecat.0fd6bda27a4a8b4d40c7fff2616dbcbec7442cb9=当前分类没有可显示的源质
+# 结果 
+aecat.d83606076e7d01fcf22712f204f49d179220ea8a=结果 
+#  · 已选 
+aecat.6ed0ee038883a5bc25c388f1198aa1d264af5fcf= · 已选 
+#  · 隐藏 
+aecat.757a3e3d3c23e8d5a9eb800befe4e0b9a3b127b4= · 隐藏 
+# 存在同名不同变体：点击同名行可展开查看
+aecat.db695cbaa5c0faf264b39c0c6de713b6d1b66ed6=存在同名不同变体：点击同名行可展开查看
+# 名称/注册名包含（一次性）
+aecat.b42dd65bab6c603058af194b74698171fe8602fa=名称/注册名包含（一次性）
+# 应用
+aecat.4562024ddec75c55f0d35dc590dc7e113ffb114d=应用
+# 添加成员
+aecat.bd09d526e3740f3172c46bb9c6ca0cfb2d30f7cf=添加成员
+# 批量操作
+aecat.eae7c2c8a99dd2b7f67e6c6aefd6c470bee1fce1=批量操作
+# 归属
+aecat.eee0f5aef49c0f06ab7298c7dd67ff8052d75be6=归属
+# 全选
+aecat.3e44b2a93338b93b71085d95f49747a3284a6438=全选
+# 反选
+aecat.ae05880411807d7df483db9390732a068ea6fe1d=反选
+# 清空
+aecat.84fcd70d428006624e30cd117207ed09ba9fbade=清空
+# 属性选择
+aecat.2f21107ab3b39961401ba63a7fbef3beac0f901b=属性选择
+# 返回分类
+aecat.f97650fededee7df6f2dd2865ef49864022f304e=返回分类
+# 终端添加
+aecat.e2452574a28851d04cdbc4024379c85c5a021239=终端添加
+# NEI 添加
+aecat.c1609bf4166d8b63e0279fe2d7432d0f81e6b7c2=NEI 添加
+# 属性添加
+aecat.1e1a907d49a76f00090f74d01070301d52725e25=属性添加
+# 请先勾选成员
+aecat.37f892dbaeca090c010a192506ccf050a05dd392=请先勾选成员
+# 请先选中成员或悬停在一个成员行上
+aecat.c0f883d147b0552eb411b63997b8fe4e41427df6=请先选中成员或悬停在一个成员行上
+# 源质分类不支持属性选择
+aecat.72c30e1194da1d0677f8ca90d8a8dfe8feeef331=源质分类不支持属性选择
+#  个成员
+aecat.90764ab6868e57136df93d475bcedc4f863836cd= 个成员
+# 批量操作（已选 
+aecat.176a81671bbd23c6ddf16a7ebf8a1d431f6e4fa4=批量操作（已选 
+# 从当前空间所有普通分类移除？
+aecat.b33af1fbe1ee1ab42477d57f5b9bc2242238c253=从当前空间所有普通分类移除？
+# 受影响分类: 
+aecat.d43fabd01fc1c075c785a3e2bc630ca56821fbba=受影响分类: 
+# 移动目标（可多选）
+aecat.c4b66b4fe90ba0b1a50aa9c0999d5d1b305c4b72=移动目标（可多选）
+# 添加目标（可多选）
+aecat.0f6f5c10ee0a5fd45d9107c55dd0f7dd23172dc1=添加目标（可多选）
+# 移除当前分类
+aecat.8c7676d266baea5853cc28a40bea76611246b82e=移除当前分类
+# 添加到其他分类
+aecat.16d6988a9d89e7fc72657281978a71dd62ef5605=添加到其他分类
+# 移动到其他分类
+aecat.e075caa98fa1ecdcfb8c468150df2a864981b941=移动到其他分类
+# 从所有普通分类移除
+aecat.ae5d508963cd35e8f1245fd0ab327be35a98a555=从所有普通分类移除
+# 请选择至少一个目标分类
+aecat.10c6a7711c5e95b4ff0fb556f2c058dc20bbc298=请选择至少一个目标分类
+# ；注意：目标为来源子分类，父级汇总可能不可见
+aecat.c6ae63621dcb934eebef7aeb0f87892f1f8aeb4d=；注意：目标为来源子分类，父级汇总可能不可见
+# 请输入名称或注册名的一部分
+aecat.32ca11aa13d4b4c5a1567a896d234c85a745fdb9=请输入名称或注册名的一部分
+# 没有找到匹配物品
+aecat.cc906473b2b1f9a9c94f12ac341f48bba370849a=没有找到匹配物品
+# 手动
+aecat.2a4a4de8068bca0ce15d7f585b825e96e4b17298=手动
+# 子分类
+aecat.2a7a7e2165474e5fe38a38c955443430c7252baf=子分类
+# 同名
+aecat.1ae92996d01eab96d752d499ff0755c0cd6e3150=同名
+# 手动+规则
+aecat.a0d0a732e6942059f984ec437b5a60d3daefae7a=手动+规则
+# 规则
+aecat.ed904c685ab04df603896f6a3ff27ecf3b5fa4fa=规则
+# 分类图标
+aecat.698667d1b71aa3f3aadfb8ef3840204784043ec0=分类图标
+# 鼠标拿着流体容器时左键点击设置
+aecat.549db0ce2178b4977ef63856a6c1059045c6a322=鼠标拿着流体容器时左键点击设置
+# 鼠标拿着源质容器时左键点击设置
+aecat.c215edb144386128db13526b123337dbf64a5b23=鼠标拿着源质容器时左键点击设置
+# 鼠标拿着物品时左键点击设置
+aecat.c09a6bf4ccf1c4819ac2dbe5981fc1a5d511069c=鼠标拿着物品时左键点击设置
+# 空手左键选择物品 / 流体 / 源质图标
+aecat.485d8854d56976d07921407cb788e0be5bb7eccb=空手左键选择物品 / 流体 / 源质图标
+# 空手右键清除图标
+aecat.c3c071d632b6d4db3870a9be1729e8b4de0c0f64=空手右键清除图标
+# [收] 
+aecat.9e546e849d0a95be20de6c24637d9259e129e4bf=[收] 
+# 删除 “
+aecat.68390881fee58c19625c7413b685dc4b6a5e825a=删除 “
+# 确认删除
+aecat.3c06abe116516cfd8b5a86c011d19d7d48d1023d=确认删除
+# 选择新父分类
+aecat.4385a114780858b79e08a31f4fde3d0e9423c037=选择新父分类
+# 移到根级
+aecat.edd3fd8ec43fec2605062123fbfc1adecffb308a=移到根级
+# Enter 确认 / Esc 取消
+aecat.a9d40a688b9b754d184565c449f250ef3633e52b=Enter 确认 / Esc 取消
+# 新建
+aecat.0cda8d1c718254337f79c28fd5155237c149a837=新建
+# 子类
+aecat.03b9de1e4a1ee004fd5eab42861877d01b4bf74b=子类
+# 改名
+aecat.4d91317639e128415783dcb6ee49f0e454041eda=改名
+# 删除
+aecat.3755f56f2f83187613e709269508ddfdb8018b9c=删除
+# 移动
+aecat.591f3aa55fdaff6399caf95d6ec48ab9e2fc6d43=移动
+# 成员
+aecat.c1ee9f019045fb6de7cc1ee0fcdb480d0025fcda=成员
+# 收藏
+aecat.d07cee786ae5252536cba2aed4e57c4a58be82fc=收藏
+# 排序
+aecat.dc35af8d69c59ae16854f91a869f9edcdc167394=排序
+# 撤销
+aecat.9fcefd8dc81ef205be34ce3148249bcd90120aa6=撤销
+# 重做
+aecat.1238f0d363619389082cc17e643d9b4fdf98a977=重做
+# 重命名分类
+aecat.d31f37948cda26ae71e9eeb5b4ce9cbc8e3cf245=重命名分类
+# 新建子分类
+aecat.6548b100e4f2ed28f8be7db3b47becd92baf17c8=新建子分类
+# 新建根分类
+aecat.de309875e1359d64f1158f24182001c7a871122c=新建根分类
+# 名称不能为空
+aecat.ca898456b2dee5d772ff7051218f1f28f414f3f9=名称不能为空
+# 分类不存在或不可重命名
+aecat.6c39652427cbecebe7856e915d07341a03d09bfe=分类不存在或不可重命名
+# 分类已重命名
+aecat.b3cba404b8bf7155481fb09f364afa849f84db80=分类已重命名
+# 父分类无效
+aecat.69faae5e90a3214b8cf7429179af55f6bf75f8f1=父分类无效
+# 分类已创建
+aecat.183f51b5c29e006f6667b8afdd96ca6779610bc5=分类已创建
+# 创建失败: 
+aecat.3acc59fba4c85533f019ed69066a5c0d49cf349d=创建失败: 
+# 分类不存在或不可删除
+aecat.5020967a9db5f115e096e98e70fa9119a1bb7189=分类不存在或不可删除
+# 删除失败: 
+aecat.5a5a8a09ccea7a5e8aeb52faaa6002e5775027be=删除失败: 
+# 已删除；快照物品 
+aecat.18341828ba6ea1a96ba642b51fb29416e5364e24=已删除；快照物品 
+#  个，规则
+aecat.3743c41bcb5b26890c3d1bd86a19a1bb80d8024a= 个，规则
+# 无
+aecat.72077749f794f21a6478e5677f0603a6daad5158=无
+# 已保留快照
+aecat.ed08add2f4d566ca078eac544109da2a3f638085=已保留快照
+# 已删除
+aecat.fb5fe1e266c6f81e9923360ef32d753631d003d7=已删除
+# 分类不存在或不可移动
+aecat.c5997af1a613f650512e76a0441aca0c71de5bb4=分类不存在或不可移动
+# 不能移动到系统分类
+aecat.a38ef6085146adc3e8585c0edab312c3d604ee46=不能移动到系统分类
+# 分类已移动
+aecat.16754870a331a5a0d7209ae9e2131b5161d37e2d=分类已移动
+# 移动失败: 
+aecat.399a1cfd23a0545310c8c71fb638a47b5cdbbcfc=移动失败: 
+# 全部流体
+aecat.23b882d7025687e3aea8ee6ef87ca2e65ff2090c=全部流体
+# 全部源质
+aecat.8730ddd75aa5cefad4234bb2b1b366776a562339=全部源质
+# 未分类
+aecat.b28f13ea3e5c62a22aa1fdb327b6a16bb96e83f5=未分类
+# 收藏 (
+aecat.9900b2c2f3ccfd11a7f158c36de17cbb0345c66c=收藏 (
+# 没有当前分类中的匹配成员
+aecat.3b1e6d9bae350678316b89481a43c97bce57b24e=没有当前分类中的匹配成员
+# 已将 
+aecat.f6f35b597feca36562a90bf3b0acf438bf578a58=已将 
+#  个匹配成员加入批量选择
+aecat.e6741e61ef1f4e9a5d9d1901be502553b2588a0b= 个匹配成员加入批量选择
+# 没有匹配当前分类的成员
+aecat.79b52fff0b3aa6c0982c21415ea367bc27a16ba1=没有匹配当前分类的成员
+# 目标分类无效
+aecat.a2a8474f899ca6001f1d80bd5020021e61874993=目标分类无效
+# 属性添加失败: 
+aecat.0c2e987b7cc285720519c0544901186b957d03e2=属性添加失败: 
+# 当前终端暂未接入添加模式
+aecat.298022bd2e388f5b7bfd4745515e5308ab4cd976=当前终端暂未接入添加模式
+# 当前终端暂未接入 NEI 悬停模式
+aecat.1164c81157a8bcd311b48484509a56de69872a4e=当前终端暂未接入 NEI 悬停模式
+# 增广样板
+aecat.339f2149d5ecf0a0fa9c505821f1422ed6fec83a=增广样板
+# 只能向普通分类添加物品
+aecat.cfb35777b905d69367a18ac999a7763a25387140=只能向普通分类添加物品
+# 物品添加: 
+aecat.3bcea188325f062ed91abbf587088cdb628d5d73=物品添加: 
+# NEI添加: 
+aecat.814226ab3c52e61aef9d8006e1bac991f5950885=NEI添加: 
+#  (N 加入)
+aecat.a414564da6dab8094ed9cc489ffc154a37ed7d7c= (N 加入)
+# 已加入「
+aecat.e7ac62aa6365426e5ff26c3827861b59e9e4c40b=已加入「
+# 添加失败: 
+aecat.952f6f0c9bbda5f2ad7bd7444838a8b648ba88dc=添加失败: 
+# NEI 物品无法转为流体/源质
+aecat.1a276f65aad809fd290fc40898a6b328040958ce=NEI 物品无法转为流体/源质
+# 当前是
+aecat.64784582a72df1698ffed7cc7c4710ec32af695a=当前是
+# 域，不能添加
+aecat.88fa54d3c460425b400d26b48e91660bfa965fc1=域，不能添加
+# 请把鼠标悬停在 NEI 物品上再按 N
+aecat.62b03dc73c2848198dc4cc6e5a02d8fe622bcfbd=请把鼠标悬停在 NEI 物品上再按 N
+# 已从 NEI 加入「
+aecat.9138789006314bca6de869b3e6ed5780e99b3fa3=已从 NEI 加入「
+# NEI 添加失败: 
+aecat.52d0551ba8a82cf731299ef5df4aff6007a7de67=NEI 添加失败: 
+# 设置图标: 点击
+aecat.106a564ff6a8e58565e698ca7db3de0607010174=设置图标: 点击
+# , Esc 取消
+aecat.d9d9d3c7814ea0693485a42548528e39d3e8b26f=, Esc 取消
+# 无法使用该样本
+aecat.b8cc6b5db26a35b00319b9324fbcee7b73102c3a=无法使用该样本
+# 已设置「
+aecat.8d19143976555b1af37ba794dd36a34270d1ce10=已设置「
+# 」的图标
+aecat.fa20a4b0ddd27852bb00b6c1f607279bfcc4cec2=」的图标
+# 设置图标失败
+aecat.83d0ac3e6217dd0bc48a7e79ab3bfc41494130b7=设置图标失败
+# 已取消设置图标
+aecat.a8a8173d0a6136c8398d4a2ece11654b4c63c438=已取消设置图标
+# 请点击一个物品或流体
+aecat.2f3961d5c7e16c6be007c925f0c4af1d4e2d9077=请点击一个物品或流体
+# 请点击一个当前域的样本
+aecat.2db97d8748b78fd6b76d3455195221a2d4f466b5=请点击一个当前域的样本
+# 已取消添加
+aecat.78811aed52a583fbd7d7af6fc11058b60e3d7f90=已取消添加
+# 先选择一个普通分类
+aecat.b9259b19b3380d610916c3413d3b1558f7fa3b35=先选择一个普通分类
+# 显示名称
+aecat.75ae6a8a7dd16eefb1228154be57da9fb63e0841=显示名称
+# 注册名
+aecat.d1bac6bc1b4709f4f7a6abda21ba303482268630=注册名
+# 所属Mod
+aecat.9d1dcf5f4d12cc0515aed6984f9eac5c40250e5f=所属Mod
+# 完整NBT
+aecat.84ace4a4c83d2ce5060585aa1d57a7f618ee15a1=完整NBT
+# 矿辞
+aecat.bf331e23e8d6cd221f7e099ac06cb32bf8b4653f=矿辞
+# 最大堆叠
+aecat.81d38a97a490bcac44525256b1647a8c81eaad18=最大堆叠
+# 最大耐久
+aecat.24c53704490fe7fcce1674a350f92d56405e648c=最大耐久
+# 可堆叠
+aecat.ee5def71ccd5a005ee501d4674387d13a5a29dba=可堆叠
+# 可损耗
+aecat.12ce3dac4c2b4dbc917e41edfc8dcb0867379b57=可损耗
+# 方块物品
+aecat.8d7aff1cd122def37d11f987094a6ca024acff5c=方块物品
+# 食物物品
+aecat.0d13d22881bfee6c50a211fc7cb8ad4d910445a5=食物物品
+# 熔炉可烧制
+aecat.8f4d4f3982011edc793adf859d850be2efbc622b=熔炉可烧制
+# 熔炉燃料
+aecat.17a134abad0fcc5c6a5bc1b6c6dfdc18ebafb822=熔炉燃料
+# GT粉碎登记输入
+aecat.4a78cc70bf9ebd5066d613b8e6c3dddb078380c1=GT粉碎登记输入
+# GT离心登记输入
+aecat.2dfafec1c620c298b63df6e66977e6d21c11415b=GT离心登记输入
+# GT电解登记输入
+aecat.2b2d7cb85fa43e35791b71b3086bcd3aa9220007=GT电解登记输入
+# GT洗矿登记输入
+aecat.a3f924482109a590c746b0743451d446a8c47116=GT洗矿登记输入
+# GT筛分登记输入
+aecat.7a0b3128d78157fc70c04765cc7f7ccc5aad42cc=GT筛分登记输入
+# GT提取登记输入
+aecat.1d81df5c9255da8885522b2255e5dbcaff40a12f=GT提取登记输入
+# GT流体提取输入
+aecat.d8c8e5a1883e7b22c06986330c475e2361941616=GT流体提取输入
+# GT粉碎登记输出
+aecat.8b3090c8cf62be34a9e298415b25c2b67bba1bd8=GT粉碎登记输出
+# GT离心登记输出
+aecat.102c3930806af1eee4b6a46d5f41823c2e9577c8=GT离心登记输出
+# GT电解登记输出
+aecat.36273c120c5522b21720ff5b8c59bf9bf14c00d0=GT电解登记输出
+# GT洗矿登记输出
+aecat.9679dd899b429069cdb32ecbe9d5292877ac401c=GT洗矿登记输出
+# GT筛分登记输出
+aecat.ed708e1946ca3a153652fb81d29ee84bdb41f552=GT筛分登记输出
+# GT提取登记输出
+aecat.87413649a6ef75d52c364746cc82040ae7aca6f0=GT提取登记输出
+# GT流体提取输出
+aecat.a1677094dcc7122712a91755f8868905842fd8fd=GT流体提取输出
+# 组 1
+aecat.da84e4106ab629e9494bc1969663e56dc9c7a7e1=组 1
+# 组 2
+aecat.1dfb831077978d47b2512e9b65e65b43e3b0a2a2=组 2
+# 组 3
+aecat.99cf62f1022cd859c880e32b97752edbe3eb5df7=组 3
+# 组 4
+aecat.1ef19b34b096b53f72fc8bcd79c735e2c07346a0=组 4
+# 显示名称等于：
+aecat.319fbe3c4e72a222a1ff575af9373e4eed4bcf0e=显示名称等于：
+# 显示名称包含：
+aecat.d8abb2343cd53baf0532f0244feafa6def65ac3e=显示名称包含：
+# 注册名等于：
+aecat.e9277ca23e7cfdd5aa97df3b29af279d36b8ea13=注册名等于：
+# 所属 Mod 等于：
+aecat.0ce758d9475c03385d920799e4d54be5442b3230=所属 Mod 等于：
+# Metadata 等于：
+aecat.502124425ed4ceae3b9e2a130e8d20939db9e0f7=Metadata 等于：
+# 最大堆叠等于：
+aecat.91547453479d7cfda335d062e75a063114a42bd1=最大堆叠等于：
+# 最大耐久等于：
+aecat.7f4f13c0573fe7c925cf7e6ccd3b819c78d3aff0=最大耐久等于：
+# 等于：
+aecat.c73ebe292223f7223b98ab9944d53aa13a4e6ecb=等于：
+# 可用作 
+aecat.d309f16e3f98f5fbb32b6a18ae6901f4258c43ca=可用作 
+#  输入
+aecat.858b5d60f49071806049a7ea2b9d87e61896e833= 输入
+# 可作为 
+aecat.021a294a9c405dec9355540ef0c33828aace569e=可作为 
+#  输出
+aecat.46eeb56aaccb590fca7b0cd5df3139f9f366eb41= 输出
+# 等于：true
+aecat.b3df194d20233456a01a3c7ae93d8b335b080025=等于：true
+# 属性批量选择
+aecat.0fcd74518c6143a22e8e8eeca135b2fbcb5d8730=属性批量选择
+# 属性筛选（一次性）
+aecat.3895b2c3dd509d3150a8fcc2c418f0fff8af6c8d=属性筛选（一次性）
+# 匹配 
+aecat.cb3a43eea33b6507a8d41d718a7a09623e8a4abd=匹配 
+#  / 已选 
+aecat.f1e8f807a6caa5fec02025b2f09b85cd1953b707= / 已选 
+# NEI 全物品 · 
+aecat.f31599e634e4f29983f3253eb5d789f67b53fbc6=NEI 全物品 · 
+# 选样本
+aecat.c42424d0902f7113aa2cc1bb07eb4ea2097e8da7=选样本
+# 全不选
+aecat.ba20eba2d62f0235553b11e5a2e7a2fc7d6a6065=全不选
+# 仅匹配
+aecat.db7ef7c252b6134edd47802711a09f0cfea27372=仅匹配
+# 全物品
+aecat.f82faa3b2d4b9fbd5d7376e7f4f8c992a545708d=全物品
+# 搜索物品（全物品可补选）
+aecat.f1e2b2f6bb5f7dfeb321f47623285ec09602a0fa=搜索物品（全物品可补选）
+# 总组 AND
+aecat.013a90ac168fb439b251f5ca4dc806d7d512bab9=总组 AND
+# 总组 OR
+aecat.279218670ecc0274fe077ef83410ccc446ed7967=总组 OR
+# 总组反相
+aecat.9a954dc86f5c9cfc4f958b601007de2bfea9d3ac=总组反相
+# 总组正向
+aecat.a1e137b90fe92ff18dfa6510460fd6ef3b852b1f=总组正向
+# 新增条件
+aecat.a20ad5803bd8e034637ac71933b815a3088b7394=新增条件
+# 删除条件
+aecat.bc6bfafe1a1ed6d3db3fe2515949f85b6be84abf=删除条件
+# 属性 >
+aecat.d6108e1fd800c1122f79e80e10ac52251559d7e0=属性 >
+# 反相
+aecat.3919bacc128106352518737b9ab5518b5dd47c8a=反相
+# 正向
+aecat.85ad91b21b588f7feb10e0b63987b28932fee94b=正向
+# 组AND
+aecat.1509d382d958f8c91ca4ad3d934ae688cddd27c1=组AND
+# 组OR
+aecat.641d3b800572e8af36939e98db12f72b85bf03c3=组OR
+# 组反
+aecat.ef4963d4134289dbda459077d167678535928f03=组反
+# 组正
+aecat.5165daec201cc0133c641c29970fcf85e2da6cf8=组正
+# 加入批量选择
+aecat.0c8e6821e0fbbc7706039e75a86033b13b46ac01=加入批量选择
+# 确认加入
+aecat.b844fa8a2cec28e391b4c298eae36f357526a95d=确认加入
+# 预览匹配
+aecat.76aaa915444527edd33aee06a1a40b511d478316=预览匹配
+# 返回
+aecat.11d024154013c0ca47dfaeca33ecdeb6a5b9fcb6=返回
+# 当前终端没有可用物品作为样本
+aecat.f435069ba7a206d0e5a7abb021b59b2a7827d2b7=当前终端没有可用物品作为样本
+# 选择样本物品
+aecat.20402884d3649e84c60429c407acb4a8c702cd5a=选择样本物品
+# 没有匹配的样本
+aecat.9c4cc23577a009f4cae471a48b8d1654645f0dc0=没有匹配的样本
+# 关闭
+aecat.6c14bd7f6f9e54e46024d35dfe2c4548c9a3821d=关闭
+# 样本读取失败
+aecat.deec2e7055b3d626302d906b620c32952c6a554a=样本读取失败
+# 重命名条件组
+aecat.4dde49958530f01076bd1ff697ea98b40312f867=重命名条件组
+# 保存名称
+aecat.056421f9223bd3fc0ca2c025aafd25a748da088d=保存名称
+# 选择属性
+aecat.19f64019ce005606d9c40f572075e75ab89d196c=选择属性
+# 选择运算符
+aecat.9b79944d9ec2032cf6e7937813835ae4e2b49ab4=选择运算符
+# 选择组
+aecat.870b75c383d635fa276bb501fede8449717eb33e=选择组
+# 重命名当前组
+aecat.d5320d891ccedd72e9fc204e503ef220fb14bc6e=重命名当前组
+# 组名不能为空
+aecat.9d9c774ebdcef0af1f48f41d4cf8d77dbf3469b2=组名不能为空
+# 从样本物品生成条件
+aecat.07a5f48f837b257ef9ac7467db7ba9c3ba769a47=从样本物品生成条件
+# 没有匹配的属性
+aecat.7dd00365d7ab295ba48d09bc82a88e69f0c55f61=没有匹配的属性
+# 加入选中条件
+aecat.e60ec9a0fbb8ee47f6be7f21dddeffb1c6e9330f=加入选中条件
+# 按名称选字
+aecat.b01ad53a4904f3ed67abdc2d3077c64b5451ea3f=按名称选字
+# 请至少选择一个条件
+aecat.68f60054c1a2e5982e3e1447d222a8dfbf1766bc=请至少选择一个条件
+# 已从样本添加 
+aecat.fd3719206d07653faac116673883bd76c91ab0c4=已从样本添加 
+#  个条件
+aecat.fca6af0b1966cae0757d328aecefb673657b76c5= 个条件
+# 已选：
+aecat.3e68e54babda55b313aa1f07969ca8770b1112da=已选：
+# 加入名称条件
+aecat.bf3e273b84891423949600f62358eb1690ae4511=加入名称条件
+# 返回样本
+aecat.50c8afb8dc76a2b44416d0cece582fe3be5e8369=返回样本
+# 请先选择文字
+aecat.729ec23d4b01a14101a6ff130f333da0c45fb776=请先选择文字
+# 已添加名称包含条件
+aecat.9d50af2b68deb5f84d5ee502ca9880bccf0ddfa5=已添加名称包含条件
+# 索引尚未完成
+aecat.72765a78cd11916987fffb7f5a68bed7089bc2ae=索引尚未完成
+# 至少添加一个条件
+aecat.9e23a944eaaf23a4678f357695d8454d9b94e45f=至少添加一个条件
+# 条件值不能为空
+aecat.bdadbf65d4e74d5a43e34b06a13c9a22e19b0041=条件值不能为空
+# 布尔属性仅接受 = true/false
+aecat.fb3786b37315a509a4b1fcfd80108ee501cfaf11=布尔属性仅接受 = true/false
+# 数值条件需要整数
+aecat.a8fce3d7e7f67b7fe47284f89c69d25d03d21ae7=数值条件需要整数
+# 数值条件不支持包含
+aecat.842709090e6d7504696fbe73d8b0aa8d6839dd44=数值条件不支持包含
+# 文本条件仅支持等于或包含
+aecat.2b112dc1044166511d75a24c5e6a06e19fda8325=文本条件仅支持等于或包含
+# 矿辞请使用精确等于
+aecat.a21c0c975f9641b60c2d5d668e8d1c429e11980b=矿辞请使用精确等于
+# 仅明确匹配的物品进入预览
+aecat.2262753a2fad1e9a0b9d4d7e6b446948e84b2f04=仅明确匹配的物品进入预览
+# 索引已更新，请重新预览
+aecat.9dd21a7ef2a8717f5461c52766db814af187808d=索引已更新，请重新预览
+# 没有选中物品
+aecat.29d6b66ec0ff865c4887e92c0d92e7f46b5ad7e3=没有选中物品
+# 没有匹配当前分类的成员，或这些成员已在批量选择中
+aecat.563777329c9750565b212abfe833e345bc6b16c3=没有匹配当前分类的成员，或这些成员已在批量选择中
+# 没有新增物品或保存失败，请检查分类
+aecat.4aab3f3cb43bc30920bf35d20ea090a2d56ce3e4=没有新增物品或保存失败，请检查分类
+# （结果保留在此页，可查看后返回）
+aecat.683ececbc3560a18bddc032f6f091208b3e868f1=（结果保留在此页，可查看后返回）
+# 设置图标: 拖入/点击
+aecat.25575d9cba2afd36373c85e3adbbfa448535790b=设置图标: 拖入/点击
+# 拖放已取消
+aecat.09d284f546f4ceb209c46de3b5f0c5515e97ab8f=拖放已取消
+# 先选择一个普通分类，再拖入物品
+aecat.021d64b205ea4d6c28e1ed2d804a7db7b3a6fdc1=先选择一个普通分类，再拖入物品
+# 拖入失败: 
+aecat.01cb68ca6a4b12351a6256d4c39c55e4de85b561=拖入失败: 
+# NEI添加
+aecat.07604a0c2ce733d8a8695fe8b78ac102fc8c8f69=NEI添加
+# N 加入
+aecat.caf6c0abdf3766d710b4ef5c46aff8a551b3e4c8=N 加入
+# A 属性
+aecat.20265768297929ea868bfbfd254bdcf20a827b5c=A 属性
+# Esc退出
+aecat.535794c2aacb3f47c70ebf0b0b30dca671df206f=Esc退出
+# 物品添加
+aecat.748786c0e144461c518623cd374cff1a49148f22=物品添加
+# 点击物品
+aecat.dd54ed14ef062afa9525f99a7f46c95dfac4eac9=点击物品
+# 添加
+aecat.94191ce210d364ab7e34c7193f3927e728282b83=添加
+# 点击
+aecat.7d2dca8341e135ba6f489499a5893f28b0485ac8=点击
+# 屏幕空间有限，已自动折叠分类栏
+aecat.ab1d1dd3cdad0b3ee32065e9d0617b826de4cde2=屏幕空间有限，已自动折叠分类栏
+# 屏幕空间不足，分类栏暂时隐藏
+aecat.05574921adde056edd2047c1e0df6d67a2edd0e7=屏幕空间不足，分类栏暂时隐藏
+# NEI 拖入或左键点击取样
+aecat.3c70926519ad20824181020bcdb7b4cb83cbd9f8=NEI 拖入或左键点击取样
+# 目标: 
+aecat.846e4dbd499baeae48f8d57fa17699b40a301c05=目标: 
+# 保存失败
+aecat.40525a732872b21068ea34b2294e3a8ab7dca6c1=保存失败
+# 已在此分类中
+aecat.602f61f6c89ef4ea4c1fd27cc102073e3711bc81=已在此分类中
+# 请点击当前域的样本图标
+aecat.223b42ac04bca1762ed40c2d96ddb31c64210bc2=请点击当前域的样本图标
+# 请点击背包或终端中的物品
+aecat.9e043928094ec02e918ad4cb6a629b3501246f72=请点击背包或终端中的物品
+# 已取消图标设置
+aecat.b6fc9a95d4629a5392568803805e592c50d11cac=已取消图标设置
+# 终端
+aecat.7f55a26d7dda6d85fa6de4b62259c2da0ec2ebb8=终端
+# 玩家物品栏
+aecat.2081e49870344078d41205c85746d31a11dc20c8=玩家物品栏
+# 屏幕空间不足，已打开分类管理
+aecat.344aeb95486d4ba991a053e222a168beb65f5952=屏幕空间不足，已打开分类管理
+# 流体属性批量选择: 
+aecat.8ff105d97b77909949ce03babbc6a648ebaf01de=流体属性批量选择: 
+# 流体属性添加: 
+aecat.1c4c1de6e8f1e5d6240d088a17d57b207bd86ded=流体属性添加: 
+# 样本: 未选择
+aecat.63d6fe005ffc540ff6e1a53d3767e17dea5013ae=样本: 未选择
+# 样本: 
+aecat.45c5da86f4f6289bf3cc4febd5e5dbdd4f1892cd=样本: 
+# 选择样本
+aecat.f0e89f79d164125c405d241dd0b18821a08f2dd9=选择样本
+# 提取属性
+aecat.dc51a5f3851b0eeb3685e95ec1d9b6601fb3514e=提取属性
+# 条件: 尚未提取
+aecat.fe7057205d8c28bab98113dbf91726eeabcac5fb=条件: 尚未提取
+# 条件: 
+aecat.bab18f4d5293d53360c62d94892ff40a8d15298c=条件: 
+# 清空条件
+aecat.663c05fcfc4c121acd604d57b6fc823d82eefd9b=清空条件
+# 添加已选
+aecat.b7122de88f1985295a0b6ca6a023a811c0bad8be=添加已选
+# 请先选择流体样本并提取属性条件
+aecat.cca8728696cc493a0eddb0a2d9d70079de0fc254=请先选择流体样本并提取属性条件
+# 没有匹配的流体
+aecat.5808757670faa3c4d60b9d647484467b99aa9e03=没有匹配的流体
+#  入:
+aecat.a3da54dadf61979919302874d567b795cfe49c66= 入:
+#  出:
+aecat.1d36bb36ae7744502f1ad90f0001d1e3ceff02c8= 出:
+# 选择流体样本
+aecat.62854abde7b37a419221af0005956945f5aca718=选择流体样本
+# 已选择样本: 
+aecat.78ed1409a47ae060760354a1348e2fb8c054b497=已选择样本: 
+# 从样本提取属性
+aecat.8165ffd5fa912772683964e865da3ead42e92e99=从样本提取属性
+# 添加条件
+aecat.cf97988a592d884593f5bd710c10bafe16c709be=添加条件
+# 名称等于：
+aecat.798a1c0391437baa3f5cfd9845ead1fb7203afbb=名称等于：
+# 名称包含：
+aecat.12e60d272061aeef93a92fe139b52f9686fb8a4b=名称包含：
+# 温度等于：
+aecat.87b939fc595f4dd92afd55f3f66bbb5bb25424b5=温度等于：
+# 密度等于：
+aecat.73bfa242f23aea82a61182b470339efc82ebd57f=密度等于：
+# 气体等于：
+aecat.6c76e9c0dd8480113b98b043d5b5ffb3f260b78b=气体等于：
+# 请至少选择一个属性
+aecat.6a48cd390e0f259dfcdc846b7459698c1de94e1c=请至少选择一个属性
+# 已提取 
+aecat.80ff98aaf055daa0fbf4813286a80cde85115dff=已提取 
+#  个属性条件
+aecat.48b914fa1784abce917a24dce173822410e576d2= 个属性条件
+# 请先选择一个流体样本
+aecat.36c2cc0daa46d059aecbff038cf6980122a4d6ce=请先选择一个流体样本
+# 已清空条件
+aecat.b099580ba7876eeab055d2cef0ea50c37dbdff08=已清空条件
+# 请先提取属性条件
+aecat.1a367d27c3acfd648405445925d744b36e831572=请先提取属性条件
+# 请先选择流体
+aecat.a8b52a4412b6e86f526febeab1303c433ab25471=请先选择流体
+# 已加入 
+aecat.68c0b378dbbd8a100d28c1abd07e64b304a45071=已加入 
+#  个批量选中流体
+aecat.43f2f4752852245bd0813e71202dcb36706344a3= 个批量选中流体
+# 没有当前分类中的匹配流体
+aecat.4452e3832e2d59eb1c50cbee0909baa8e3495474=没有当前分类中的匹配流体
+#  个
+aecat.6ee50f2dfa57fd6bbc4158dc8d51ce12bab02ba9= 个
+# 已添加 
+aecat.cb9c5ec86a0919c487f556dfe230b4f0d4fefe08=已添加 
+#  个流体
+aecat.da1ba282b9dede8414870765f74f6094074894f9= 个流体
+# ，已存在/失败 
+aecat.d6a83ea2167bb18bddb86de7f1627c8667c41fe0=，已存在/失败 
+# 名称
+aecat.1be7ae4fc2571d6fe52d4a109018a6d5873c1b4f=名称
+# 包含
+aecat.f896fb3776bb0bca7b88e81e26f5b1cd44ee5976=包含
+# 等于
+aecat.bd0f3091158a7877b3292d925f901da30929ad67=等于
+# 注册名='
+aecat.a0f41fc62d67e610489cedc2ac4e458ec4ebe99b=注册名='
+# 温度=
+aecat.b8c0706abba86304eb35d8035882a110dcccb212=温度=
+# 密度=
+aecat.614cd281d3220c1b29d207434d531e6fec5a5a8b=密度=
+# 气体=
+aecat.5a503f017f16ace5fe4d2a46427a99fa3890ed84=气体=
+# 选择分类空间
+aecat.329de2d49398cc43c56ed08a95e1dc6f432f3d48=选择分类空间
+#   (当前)
+aecat.87a7b2b688b04178f26f1121ab8da6641cad48cb=  (当前)
+# 当前组名
+aecat.0937376b7478018f20eb2d7ff8bcddbdd424c77b=当前组名
+# 保存改名
+aecat.67cc9f1ba7d57fb4efb8671c6f7aa9ac2eacb99a=保存改名
+# 新建组
+aecat.57c0bf5a07f09577a20d7bd076cceb3141da77d6=新建组
+# 导出方案
+aecat.121c91f2cac8e55038654e77ee853bcce205eea9=导出方案
+# 导入方案
+aecat.0aedc95d695c7d7d4e7f48cd27d9dc48c1865baa=导入方案
+# 删除以下分类空间？
+aecat.6845d95f76d168aaf80f1021cc26b5941bcf0dcd=删除以下分类空间？
+# 受影响物理终端：
+aecat.2c864a5410aa705e8aa0a0da3ce7aaf39ca91982=受影响物理终端：
+# 无线记忆：
+aecat.e53c6cf080a2ea5ea571f6cab6abae52aa1df767=无线记忆：
+# 受影响
+aecat.cfd56d9695ae82dbc0f984d498b1f4bc10244eac=受影响
+# 不受影响
+aecat.0c6b57d875cffc6832138b3963b42350e0f95637=不受影响
+# 受影响的绑定将回到默认组
+aecat.841cc069760cf91767cff48f77f0f5b01e31e541=受影响的绑定将回到默认组
+# 删除失败
+aecat.72250c5922f28b4fc84f3fd651fef68043ca8924=删除失败
+# 切换失败
+aecat.9e2fdc4fee08808e8fe010e687aeb0996a7510ea=切换失败
+# 组 
+aecat.8f2aa53bd7d07bf50ee99cb04d3e6675866c11f4=组 
+# 新建失败
+aecat.8ee577b5953792d53b22c2dbb46960a27e132032=新建失败
+# 已新建，但切换失败
+aecat.490379dcbfd891efd1113e80edfdd53aeb81b025=已新建，但切换失败
+# 默认组不能改名或保存失败
+aecat.546fcc697938d7f7cb41931152466e024fc86395=默认组不能改名或保存失败
+# 选择图标
+aecat.ef6e0d1008d04fa634c30b600b9e630494d64dc0=选择图标
+# 没有匹配的图标
+aecat.b78bec3cd72303aa001368d34fb705c276e41744=没有匹配的图标
+# 清除图标
+aecat.e5729c06d3490893b2f1e0f339fa095c35fd4d27=清除图标
+# 该样本无法作为图标
+aecat.348c573e597f1811cf9c4c3f02a290a953736f75=该样本无法作为图标
+# 切换物品会重置当前未保存的勾选
+aecat.8c5608535e87563f8b1236aa2efa48fa087801e7=切换物品会重置当前未保存的勾选
+# 资源归属
+aecat.fc7c6f43205ef533e84a2cc6c5b6cde0776b07a1=资源归属
+# 勾选 = 保存后是否属于此分类；行内文字 = 当前归属状态
+aecat.d7bac319d67123e9287bfa4624efd36c4cee9ea3=勾选 = 保存后是否属于此分类；行内文字 = 当前归属状态
+# 当前：直接属于此分类
+aecat.e8a439ef415d106f7198f59c0afcac6c169ad2a6=当前：直接属于此分类
+# 当前：因子分类继承而在此显示
+aecat.2ba0006da36b56c56b86a8485483dccbc7a56f28=当前：因子分类继承而在此显示
+# 当前：因属于子分类「
+aecat.f9b2592abfc972caece4b46be5ce39886321d98b=当前：因属于子分类「
+# 」而在此显示
+aecat.77c6d1033eb4fa905bbba61cf30c96c80cc19552=」而在此显示
+# 当前：本级排除，不在此分类显示
+aecat.03b592a4e314d8004f774d6cacb5833b8f73c499=当前：本级排除，不在此分类显示
+# 当前：不属于此分类
+aecat.91fa3629c5067988ff9e7c0f9071b9aeeb216313=当前：不属于此分类
+# 保存后：属于此分类
+aecat.1cc323cef7f21b7eacc82a632c9b40a5765bcdbb=保存后：属于此分类
+# 保存后：不属于此分类
+aecat.1c55e5648b0bb515affb2a5303ca8a0b6f3f1bbb=保存后：不属于此分类
+# 没有匹配分类
+aecat.57322c51609929a22ab708edd623190b40594394=没有匹配分类
+# 上一个
+aecat.57b27163cee2b947d8aa6a87a97022b055e8c7f1=上一个
+# 下一个
+aecat.159a87b9e07f96db354d5e610185eafe137c1840=下一个
+# 保存
+aecat.fadf24dbc5a9e0bb05b83081423a8be08476103a=保存
+# 导出分类方案
+aecat.386c9ff7477836457a81f1aaea052d6c66673e92=导出分类方案
+# 作者（可留空）
+aecat.97246e0edc30fee451aa6523752f2f09d37e4bb9=作者（可留空）
+# 版本（可留空）
+aecat.44023db8b5f948c526b5d469527c2c0384795f59=版本（可留空）
+# 简介（可留空）
+aecat.ef397ae99d93aee379364f0b4056442d8194aaf5=简介（可留空）
+# 确认导出
+aecat.471af88fecfda6f550221cc7b66c186a2093ae36=确认导出
+# 打开目录
+aecat.031c10557843a90b3bf9366f216d32c8f4bfd3be=打开目录
+# 已导出: 
+aecat.6e543519b58a765d3e3a8cc5523fa3bfb386c645=已导出: 
+# 导出失败: 
+aecat.7ddb6c5ac517d720edb2a34b40b940ffc3ce2f46=导出失败: 
+# 导入分类方案
+aecat.99a0228e336f11325d4defc4184eb2a3be5076bf=导入分类方案
+# [内置] 
+aecat.579032f5a3da5d05df2a8be2b59e802b5e1ae8c6=[内置] 
+# [外部] 
+aecat.826cc9794ca51add5b622e7571528202a8662f13=[外部] 
+# 物品 
+aecat.521404d270326c59b750670faa4c9bb3655d0448=物品 
+#  · 流体 
+aecat.b21cf6ed0b1a7a454405940d694c7ac7789f90db= · 流体 
+#  · 源质 
+aecat.46309a76a4f0c8661e52f93e1f47577bf60d167f= · 源质 
+#  · 规则 
+aecat.657e0059758cb2db69de330ee89f2b18771beca3= · 规则 
+#  · 图标 
+aecat.d5d2a8ce7f33bf6a307285486f30cc184ea281a4= · 图标 
+# GTNH 内置预设
+aecat.86ee5fb6d52822dc8868f565faaf27751eab9dd2=GTNH 内置预设
+# 目录为空，可刷新后重试
+aecat.21472feceb9fba8a3485f4394f23d5c93e3f2a42=目录为空，可刷新后重试
+# 导入为新空间
+aecat.d56af66cdd98e9aaaa89a8fb2b419678610c77bf=导入为新空间
+# 刷新
+aecat.38108eaa1d32994acea9c1bfccdd5ce955541a8f=刷新
+# 导入失败：保存被拒绝
+aecat.734eaaa667d3762d3b6facf2c7e9297c9724c370=导入失败：保存被拒绝
+# 已导入为「
+aecat.f007971c39c7a0675256f83ff0601ab5437675ad=已导入为「
+# 导入失败: 
+aecat.b970e594b3da0dbed166ec7206d16cc02f87ef41=导入失败: 
+# 方案文件为空或过大，上限 
+aecat.518c2e90da89b5ff78e73feb0f90233bf828ac46=方案文件为空或过大，上限 
+#  字节
+aecat.4641f34b42740f209a8d8769c407bdb5f014d3f4= 字节
+# 内置
+aecat.09ceea7644dc378fbcf983266c4113b24966d318=内置
+# 矩形尺寸不能为负数
+aecat.1cee3801b42dd107fb314d771a2ba8e56b09d091=矩形尺寸不能为负数
+# 已恢复本存档上次保存失败的内存数据，请重新保存。
+aecat.2fbdfddb0700d9b6a163e2dfd262ed8a574394c3=已恢复本存档上次保存失败的内存数据，请重新保存。
+# 分类存档读取失败，已禁止写入: 
+aecat.4ede678efb7a98beb8e89938a2fbc5ddc77b2365=分类存档读取失败，已禁止写入: 
+# 未绑定有效的单人存档，已禁止写入
+aecat.96631ac22bcb21a297a9002e1ce023967978ed86=未绑定有效的单人存档，已禁止写入
+# 导入空间
+aecat.c0eb93142671e1454065682cec5a0fb34169e383=导入空间
+# 分类保存失败: 
+aecat.bd327169b7861aed406f3d784059929a30d15ae3=分类保存失败: 
+# 无法确认存档名
+aecat.a1949377be0bcea1ef879086956626c939b35cd0=无法确认存档名
+# 存档目录不匹配
+aecat.00afe9b35ee0cd7ba4a4fe1496206d48edd8d01e=存档目录不匹配
+# 存档路径不可用或已改变: 
+aecat.50b6175780fc2d4f75128fc4c554f35605ef916a=存档路径不可用或已改变: 
+# 分类存档内部结构损坏: 
+aecat.9c8628ea026a3f1defdf3c0aab2be1e3b56a8701=分类存档内部结构损坏: 
+# v4 分类记录不完整或引用无效
+aecat.1b5eb191ab301ba8b57569a6a609ea3c8f643a96=v4 分类记录不完整或引用无效
+# 检测到游戏目录中的旧共享分类文件，无法确认所属存档，未自动导入。
+aecat.74047941f7116ec1bf8654e513269f09b231023f=检测到游戏目录中的旧共享分类文件，无法确认所属存档，未自动导入。
+# 旧配置路径可能重名，未自动导入。
+aecat.adf918e2c4dc28bdb540ec80d4574668cc384021=旧配置路径可能重名，未自动导入。
+# 分类文件已在外部变更，已停止写入
+aecat.65dc19bb2f1649fc0183e4007c144f94f9a681c3=分类文件已在外部变更，已停止写入
+# 批量加入：请求 
+aecat.187e6c53227f852a86ed0a6154ef3e55c90e8db4=批量加入：请求 
+# ，成功 
+aecat.ea6bc6d0d0a0818eb1d5f20b162b27602c6d3113=，成功 
+# ，跳过 
+aecat.18ff5111851a07ed4b5aa5e0c06d369db2d42616=，跳过 
+# ，失败 
+aecat.6c51a20393562061339a0a6b911b353cf893d31c=，失败 
+# ；跳过项: 
+aecat.d001fdd8ab3722f063ba1638fd329fd24b50f2d8=；跳过项: 
+#  等 
+aecat.b2a70c68556dfcda568d7084dfde9004a6214e25= 等 
+#  项
+aecat.12de8e12528d84fca8e0db21dc237f50d358d4e0= 项
+# 请求 
+aecat.86a42d1ce90050a0af5d53e7bfe3e8968130ec46=请求 
+# 未归属
+aecat.46a9e40651b328e3a4772e9806be02a9df19d9cd=未归属
+# 直接归属
+aecat.b4ab5d3668b9adaece197a563ac6bf2c61b26969=直接归属
+# 子分类继承
+aecat.04e9da28f5a8f1c21275d8eb6f50b65206b7d960=子分类继承
+# 本级排除
+aecat.4e136855f48fa6d061c39c9396dac92c640cb430=本级排除
+# 默认
+aecat.c8d09cf955f59ce8c6e5eed43d7752fbf1ff5001=默认
+# 缺少 groups 数组
+aecat.857eb7312520a769cdfb86f9ad870e1c6013d618=缺少 groups 数组
+# groups 不能为空
+aecat.b2f324c5eb943aff16cb85d1f425916fd8184d1a=groups 不能为空
+# 第 
+aecat.f495347d6acf5c10d3e72632dcf460aa1c921d97=第 
+#  个分类组不是对象
+aecat.31d4f3ff92c04b093c98b34733cb67e41519cc0f= 个分类组不是对象
+# 分类组 #
+aecat.705bb92ab2620912c4d9686bd3ea95f57d170f10=分类组 #
+# 分类组 ID 重复: 
+aecat.4a0da9544f092d9eceeeda99c39bc9cc1ca07d5a=分类组 ID 重复: 
+# 分类组 
+aecat.7df9411e6e321dbc6d90090c9aacd8aca56c42d6=分类组 
+#  缺少 
+aecat.a76b30d1e76867dc7604b794faa5654d02405686= 缺少 
+#  对象
+aecat.339e9f31fa20c8eb71319f3b6fdc3c07a6b67318= 对象
+#  的 
+aecat.246cfa4efb1ab7898db6dfdf855837980b150782= 的 
+#  缺少 categories 数组
+aecat.d67dc649117e4fad3c5cde1013aa193fbcf42269= 缺少 categories 数组
+#  分类 #
+aecat.aaf2b8b980146533176f12be7c3da2eb4e0da196= 分类 #
+#  不是对象
+aecat.8e48715b711133e0dfd41e16458bbdedb82068cb= 不是对象
+#  的 id 重复: 
+aecat.855e1a5aeb9ab7e1228f7d2e96d8b54347976abf= 的 id 重复: 
+#  的 rule 不是对象
+aecat.d312d8b24dcf6950421a6b74a1e880045150ba7f= 的 rule 不是对象
+#  分类 
+aecat.9bf207c24cf6896ce09d0d293d3f7d6326eebdda= 分类 
+#  引用了不存在的父分类: 
+aecat.51b839e11eae66c19c1713d386d1b047b69e280f= 引用了不存在的父分类: 
+#  存在循环父子关系: 
+aecat.b3f35b2c08f59f862d9da5722f97b62df0cffeea= 存在循环父子关系: 
+#  的分类嵌套过深: 
+aecat.76987bc6a20017475ebf9e478ef224aa4d87e6dc= 的分类嵌套过深: 
+# （上限 
+aecat.0e56bcf239a574ec5e741e80587a4a948f975858=（上限 
+#  不是数组
+aecat.f7cb985ca831fefb3121e2654a020fe608e9368c= 不是数组
+#  包含非对象
+aecat.60f718685b054d2e6d50667fa368366072d38c04= 包含非对象
+#  domain 无效
+aecat.61736b680541c814ec735225b44dafb7803cf142= domain 无效
+#  域不匹配: 
+aecat.5b0a58d906047418652b6e73e4b44dbc9ef0d622= 域不匹配: 
+#  缺少字符串字段: 
+aecat.572617d07febed199640789c9fc86f5bfc5250fe= 缺少字符串字段: 
+#  为空
+aecat.ed4674add80d090dfd427fdeea1c61002a3cd94b= 为空
+# 未命名方案
+aecat.bd2be5769d95f616db98d6b2c904cb6dc22fcce1=未命名方案
+# 方案文件过大: 
+aecat.1502c40be4d2cc977da0589ce6d01968b03e7c42=方案文件过大: 
+#  字节（上限 
+aecat.32db10eb1050cf133995bad8f60c9712455d1990= 字节（上限 
+#  字节）
+aecat.77137bee6449b1c571b66f7cdecae81b3a712d29= 字节）
+# 方案文件为空
+aecat.7e38ba4cc56609387e81b830b9c29e4042dea4d4=方案文件为空
+# 物品分类数量过多: 
+aecat.ddf534ee9aa2abd852d2738275db2b777c94aca2=物品分类数量过多: 
+# 流体分类数量过多: 
+aecat.bd27427ec96c5032a7edf7806209c9260293b493=流体分类数量过多: 
+# 源质分类数量过多: 
+aecat.ea56f8c1090d4a818a83fbf2789ef2cd215e7c37=源质分类数量过多: 

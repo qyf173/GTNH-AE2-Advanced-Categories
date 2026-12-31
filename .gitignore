@@ -1,0 +1,44 @@
+# Build output
+.gradle/
+build/
+run/
+logs/
+
+# Third-party development dependencies (do not redistribute in the source repository)
+libs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+
+# Local test instances, backups and generated packages
+cat05-baseline/
+cat06-baseline/
+install-backups/
+u092-backup/
+packages/
+
+# Test screenshots, temporary logs, patches and handoff notes
+*.png
+*.log
+*.patch
+*.tmp
+RobotInput.java
+CAT-*.md
+CAT-*.txt
+RC1-BUILD.log
+RC1-TEST-REPORT.md
+CAT-07-TEST.log
+06-*.log
+05-*.log
+04c-*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+diagnostic.txt
+backups/
+github-source/
+RC2-*
