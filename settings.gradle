@@ -5,4 +5,4 @@ pluginManagement {
         mavenCentral()
     }
 }
-rootProject.name = 'aecategories-a1-warmwood'
+rootProject.name = 'gtnh-ae2-advanced-categories'

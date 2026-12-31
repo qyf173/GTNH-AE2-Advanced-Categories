@@ -1,4 +1,4 @@
-# AE2 Advanced Categories
+# GTNH AE2 Advanced Categories
 
 适用于 GTNH 2.9.x / Minecraft 1.7.10 的纯客户端 AE2 附属模组。它为 AE2 ME 终端增加可编辑分类树、规则过滤、分类图标、独立分类空间和可传播的分类方案。
 
@@ -28,7 +28,7 @@
 
 ## 安装
 
-1. 将 `AE2-Advanced-Categories-1.1.3.jar` 放入 GTNH 实例的 `mods` 目录。
+1. 将 `GTNH-AE2-Advanced-Categories-1.1.3.jar` 放入 GTNH 实例的 `mods` 目录。
 2. 启动游戏。
 3. 打开 AE2 ME 终端，左侧会出现分类栏。
 

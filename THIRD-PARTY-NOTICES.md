@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-AE2 Advanced Categories is licensed under LGPL-3.0-only. These notices identify
+GTNH AE2 Advanced Categories is licensed under LGPL-3.0-only. These notices identify
 the development-time dependencies used to compile and test the mod. The source
 repository intentionally does not redistribute their JAR files; obtain them from
 their upstream projects and follow their licenses.

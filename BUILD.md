@@ -47,5 +47,5 @@ Linux/macOS 使用 `./gradlew`，Windows 使用 `gradlew.bat`；没有 Wrapper �
 ## 版本
 
 - `@Mod.version`: `1.1.3`
-- Archives name: `AE2-Advanced-Categories`
-- 产物：`build/libs/AE2-Advanced-Categories-1.1.3.jar`
+- Archives name: `GTNH-AE2-Advanced-Categories`
+- 产物：`build/libs/GTNH-AE2-Advanced-Categories-1.1.3.jar`

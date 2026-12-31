@@ -1,4 +1,4 @@
-# AE2 Advanced Categories 1.1.3 发布审计
+# GTNH AE2 Advanced Categories 1.1.3 发布审计
 
 审计日期：2026-12-31  
 基线：1.0.1（源码与 JAR 已备份到 `backups/pre-audit-1.0.1/`）  
@@ -191,8 +191,8 @@ gradle cat05PerformanceTest --offline --no-daemon
 ## 7. 发布产物
 
 - 版本：`1.1.3`
-- JAR：`AE2-Advanced-Categories-1.1.3.jar`
-- JAR 大小：648067 bytes
-- SHA-256：`660419FB2223364C11A0C2B473E5A14C29075ADE1693973E2FB9E4A2FAE3B608`
+- JAR：`GTNH-AE2-Advanced-Categories-1.1.3.jar`
+- JAR 大小：648082 bytes
+- SHA-256：`545CF38D075586048FB628AB729C000E349F3D2340C5D94341098A9C4E6EBB2C`
 - GitHub 干净源码目录：`github-source/`
 - 完整源码压缩包：见 `release/` 下对应源码包
