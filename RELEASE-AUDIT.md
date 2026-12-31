@@ -1,11 +1,19 @@
-# AE2 Advanced Categories 1.1.2 发布审计
+# AE2 Advanced Categories 1.1.3 发布审计
 
 审计日期：2026-12-31  
 基线：1.0.1（源码与 JAR 已备份到 `backups/pre-audit-1.0.1/`）  
-目标版本：1.1.2
+目标版本：1.1.3
 
 本轮只处理发布稳定性和发布资料，不新增终端、分类或控制方块功能；已稳定的
 AE2/NEI 终端接入方案未重写。
+
+## 0.3 1.1.3 物品终端域切换同步
+
+- 物品终端展开时增加物品/流体/源质页签；
+- 物品终端收起时增加域轮换按钮；
+- 切换域时调用 AE2 原生类型过滤接口并通知服务端，使资源列表与分类树一致；
+- 切换域退出添加/NEI/图标模式，避免跨域使用旧添加目标；
+- 需要实机确认三域切换、原生类型过滤按钮状态和服务端起物品列表同步。
 
 ## 0.2 1.1.2 作者个人预设
 
@@ -142,12 +150,12 @@ gradle cat05PerformanceTest --offline --no-daemon
 
 ## 4. 静态检查记录
 
-- 1.1.2 JAR 内已确认包含内置十二版 `.aecat` 预设文件；
+- 1.1.3 JAR 内已确认包含内置十二版 `.aecat` 预设文件；
 - JAR 内包含 `LICENSE`、`COPYING`、`COPYING.LESSER`、`THIRD-PARTY-NOTICES.md`；
 - GitHub 干净源码目录除标准 Gradle Wrapper JAR 外不包含第三方开发 JAR，也不包含 `build/`、测试截图、日志、存档或内部交接文档；
 - Git 跟踪文件中的旧内部交接文档已移除；
 - 分类数量、方案大小、存档内部结构均有对应代码和测试；
-- 版本号在 `build.gradle`、`mcmod.info` 和发布文档中统一为 `1.1.2`；
+- 版本号在 `build.gradle`、`mcmod.info` 和发布文档中统一为 `1.1.3`；
 - Gradle Wrapper 已生成并纳入干净源码目录。
 
 ## 5. 许可证审计
@@ -182,9 +190,9 @@ gradle cat05PerformanceTest --offline --no-daemon
 
 ## 7. 发布产物
 
-- 版本：`1.1.2`
-- JAR：`AE2-Advanced-Categories-1.1.2.jar`
-- JAR 大小：647111 bytes
-- SHA-256：`3A3E2DDB4E8C6986B32859C1CC0B0A3B83CE1DC1771545EE14199A10525EA13C`
+- 版本：`1.1.3`
+- JAR：`AE2-Advanced-Categories-1.1.3.jar`
+- JAR 大小：648067 bytes
+- SHA-256：`660419FB2223364C11A0C2B473E5A14C29075ADE1693973E2FB9E4A2FAE3B608`
 - GitHub 干净源码目录：`github-source/`
 - 完整源码压缩包：见 `release/` 下对应源码包

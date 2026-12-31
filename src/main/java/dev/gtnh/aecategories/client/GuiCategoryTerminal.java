@@ -487,7 +487,8 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     private int navTreeTop() {
-        return this.iconMode ? 46 : 30;
+        if (this.navWidth < 140) return CategoryNavigationRenderer.TREE_TOP;
+        return this.iconMode ? 46 : 58;
     }
 
     private void clearAddMode() {
@@ -948,6 +949,58 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         applyNativeCategoryFilter();
     }
 
+    /**
+     * Manual domain switch used by the rail tabs and the collapsed-domain
+     * button. It also updates AE2's native type filters so the resource list
+     * shown behind the category rail matches the selected domain.
+     */
+    private void selectDomain(CategoryDomain target) {
+        if (target == null) return;
+        boolean changed = target != this.domain;
+        if (changed) {
+            this.clearAddMode();
+            this.clearNeiHoverMode();
+            this.clearIconMode();
+            this.navTreeScroll = 0;
+        }
+        this.domain = target;
+        this.categoryPanel.setDomain(target);
+        this.categoryPanel.selectCategory(CategoryStore.SYSTEM_ALL);
+        this.categoryFilterCache.invalidate();
+        this.applyDomainToNativeFilters(target);
+        this.syncCategoryFilter();
+    }
+
+    private void cycleCollapsedDomain(boolean forward) {
+        CategoryDomain next;
+        if (forward) {
+            next = this.domain == CategoryDomain.ITEM ? CategoryDomain.FLUID
+                    : this.domain == CategoryDomain.FLUID ? CategoryDomain.ESSENTIA : CategoryDomain.ITEM;
+        } else {
+            next = this.domain == CategoryDomain.ITEM ? CategoryDomain.ESSENTIA
+                    : this.domain == CategoryDomain.ESSENTIA ? CategoryDomain.FLUID : CategoryDomain.ITEM;
+        }
+        this.selectDomain(next);
+    }
+
+    private void applyDomainToNativeFilters(CategoryDomain target) {
+        if (this.typeFilters == null) {
+            GuiCategoryTerminal.logLayout("domain switch: native type filter unavailable");
+            return;
+        }
+        for (IAEStackType<?> type : AEStackTypeRegistry.getAllTypes()) {
+            this.typeFilters.setEnabled(type, UnifiedStacks.domain(type) == target);
+        }
+        try {
+            this.updateTypeFilters(this.typeFilters.getFiltersMap());
+            appeng.core.sync.network.NetworkHandler.instance.sendToServer(
+                    new appeng.core.sync.packets.PacketMonitorableTypeFilter(
+                            this.typeFilters.getImmutableFilters(), this.inventorySlots.windowId));
+        } catch (Throwable error) {
+            GuiCategoryTerminal.logLayout("domain switch filter sync failed: " + error);
+        }
+    }
+
     public void openResourceLookup(CategoryDomain lookupDomain, CategoryKey key, String label) {
         this.openResourceLookup(lookupDomain, key, label, this);
     }
@@ -1100,7 +1153,7 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     protected void mouseClicked(int mouseX, int mouseY, int button) {
-        if (this.handleNavigationClick(mouseX, mouseY)) return;
+        if (this.handleNavigationClick(mouseX, mouseY, button)) return;
         if (this.neiHoverCategoryId != null) {
             return;
         }
@@ -1146,11 +1199,25 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     /** Navigation clicks must work in add/NEI modes just like the overlay terminals. */
-    private boolean handleNavigationClick(int mouseX, int mouseY) {
+    private boolean handleNavigationClick(int mouseX, int mouseY, int button) {
         if (!(this.expanded && this.isInNavigation(mouseX, mouseY))) return false;
         CategoryPanel.Row row;
         int localX = mouseX - this.guiLeft;
         int localY = mouseY - this.guiTop;
+        if (this.navWidth < 140 && (button == 0 || button == 1)
+                && CategoryNavigationRenderer.isOverCollapsedDomainCycle(mouseX, mouseY,
+                        this.guiLeft, this.guiTop)) {
+            this.cycleCollapsedDomain(button == 0);
+            return true;
+        }
+        if (this.navWidth >= 140 && !this.iconMode && button == 0) {
+            CategoryDomain target = CategoryNavigationRenderer.domainAt(mouseX, mouseY,
+                    this.guiLeft, this.guiTop + 16, this.navWidth);
+            if (target != null) {
+                this.selectDomain(target);
+                return true;
+            }
+        }
         if (this.navWidth >= 140 && this.isOverIconModeButton(localX, localY)) {
             if (this.iconMode) this.clearIconMode();
             else this.enterIconMode();
@@ -1400,6 +1467,7 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
         }
         if (this.navWidth < 140) {
             this.drawNavTopButton(true);
+            CategoryNavigationRenderer.drawCollapsedDomainCycle(this.fontRendererObj, 0, 0, this.domain, false);
             this.drawCollapsedTree();
             int railButtonY = this.ySize - 30;
             int railButtonW = this.navWidth - 16;
@@ -1430,7 +1498,10 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
             hint = this.fontRendererObj.trimStringToWidth(this.addModeFeedback, this.navWidth - 12);
             hintColor = this.addModeFeedbackError ? -34953 : Ae2NativeTheme.TEXT;
         }
-        if (!this.iconMode) this.fontRendererObj.drawString(hint, 10, 21, hintColor);
+        if (!this.iconMode) {
+            this.fontRendererObj.drawString(hint, 10, 21, hintColor);
+            CategoryNavigationRenderer.drawDomainTabs(this.fontRendererObj, 0, 16, this.navWidth, this.domain);
+        }
         if (this.iconMode) {
             Ae2NativeTheme.inset(8, 24, 18, 18);
             GenericCategory<?> target = this.iconModeCategoryId == null ? null
@@ -1457,7 +1528,7 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     private void drawNavTopButton(boolean expand) {
-        int x = expand ? 8 : this.navWidth - 22;
+        int x = this.navWidth - 22;
         int y = 5;
         Ae2NativeTheme.buttonFrame(x, y, 14, 12);
         Ae2NativeTheme.centerText(this.fontRendererObj, expand ? ">" : "<", x, y, 14, 12, Ae2NativeTheme.TEXT);
@@ -1475,9 +1546,6 @@ extends GuiMEMonitorable implements CategoryTerminalHost {
     }
 
     private boolean isOverNavTopButton(int localX, int localY) {
-        if (this.navWidth < 140) {
-            return localX >= 0 && localX < this.navWidth && localY >= 0 && localY < 24;
-        }
         int x = this.navWidth - 22;
         return localX >= x && localX < x + 14 && localY >= 5 && localY < 17;
     }
